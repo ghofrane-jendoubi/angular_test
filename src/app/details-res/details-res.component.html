@@ -1,0 +1,21 @@
+<br />
+<div class="container" *ngIf="residence">
+  <div class="card">
+    <div class="card-header bg-primary text-white text-center">
+      <h3>Détails de la résidence</h3>
+    </div>
+    <div class="card-body">
+      <div class="text-center mb-3">
+        <img [src]="residence.image" class="img-fluid" style="max-width: 300px; max-height: 200px;">
+      </div>
+      
+      <p><strong>ID :</strong> {{ residence.id }}</p>
+      <p><strong>Nom :</strong> {{ residence.name }}</p>
+      <p><strong>Adresse :</strong> {{ residence.address }}</p>
+      <p><strong>Status :</strong> {{ residence.status }}</p>
+      <p><strong>Créé le :</strong> {{ residence.created_at }}</p>
+      <p><strong>Modifié le :</strong> {{ residence.updated_at }}</p>
+    </div>
+    
+  </div>
+</div>

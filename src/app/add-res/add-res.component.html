@@ -1,0 +1,61 @@
+<br />
+<br />
+<h2 class="text-center">Ajouter une résidence</h2>
+<form [formGroup]="resform">
+  <div class="input-group mb-3">
+    <div class="input-group-prepend">
+      <span class="input-group-text">Nom</span>
+    </div>
+    <input
+      type="text"
+      formControlName="name"
+      class="form-control"
+      placeholder="Entrez le nom de la résidence"
+    />
+  </div>
+  
+  <div class="input-group mb-3">
+    <div class="input-group-prepend">
+      <span class="input-group-text">Adresse</span>
+    </div>
+    <input
+      type="text"
+      formControlName="address"
+      class="form-control"
+      placeholder="Entrez l'adresse"
+    />
+  </div>
+  
+  <div class="input-group mb-3">
+    <div class="input-group-prepend">
+      <span class="input-group-text">Image (URL)</span>
+    </div>
+    <input
+      type="text"
+      formControlName="image"
+      class="form-control"
+      placeholder="Entrez l'URL de l'image"
+    />
+  </div>
+  
+  <div class="input-group mb-3">
+    <div class="input-group-prepend">
+      <span class="input-group-text">Status</span>
+    </div>
+    <select formControlName="status" class="form-control">
+      <option value="">Sélectionnez un status</option>
+      <option value="Disponible">Disponible</option>
+      <option value="En construction">En construction</option>
+      <option value="Vendu">Vendu</option>
+    </select>
+  </div>
+ 
+  <div class="text-center">
+    <button class="btn btn-primary" [disabled]="resform.invalid" (click)="add()">
+      Ajouter
+    </button>
+    <button class="btn btn-secondary ms-2" [routerLink]="['/list']">
+      Annuler
+    </button>
+  </div>
+</form>
